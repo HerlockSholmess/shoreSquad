@@ -303,7 +303,12 @@ a:focus {
 }
 
 .weather-section {
-    background-color: var(--white);
+    background-color: #1a2a3a;
+}
+
+.weather-section .section-title {
+    color: #00ddff;
+    text-shadow: 0 0 10px rgba(0, 221, 255, 0.3);
 }
 
 .events-section {
@@ -365,19 +370,21 @@ a:focus {
 }
 
 .weather-card {
-    background-color: var(--light-bg);
+    background-color: rgba(0, 119, 190, 0.15);
     padding: 2rem;
     border-radius: var(--border-radius);
     text-align: center;
     box-shadow: var(--box-shadow);
     transition: var(--transition);
-    border: 2px solid #e0e0e0;
+    border: 2px solid #0099ff;
+    backdrop-filter: blur(10px);
 }
 
 .weather-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--box-shadow-lg);
-    border-color: var(--primary-color);
+    border-color: #00ccff;
+    background-color: rgba(0, 119, 190, 0.25);
 }
 
 .weather-icon {
@@ -388,12 +395,12 @@ a:focus {
 .weather-temp {
     font-size: 2rem;
     font-weight: 800;
-    color: var(--dark-color);
+    color: #00ddff;
     margin-bottom: 0.5rem;
 }
 
 .weather-description {
-    color: var(--dark-color);
+    color: #88ddff;
     margin-bottom: 1rem;
     font-weight: 600;
 }
@@ -402,7 +409,7 @@ a:focus {
     display: flex;
     justify-content: space-around;
     font-size: 0.9rem;
-    color: var(--dark-color);
+    color: #66ccff;
     font-weight: 500;
 }
 
