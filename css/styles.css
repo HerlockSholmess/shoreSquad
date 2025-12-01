@@ -46,9 +46,10 @@ body {
 
 /* ========== Typography ========== */
 h1, h2, h3, h4, h5, h6 {
-    font-weight: 700;
+    font-weight: 800;
     line-height: 1.2;
     margin-bottom: 1rem;
+    color: var(--dark-color);
 }
 
 h1 {
@@ -65,7 +66,9 @@ h3 {
 
 p {
     margin-bottom: 1rem;
-    color: var(--text-light);
+    color: #444444;
+    font-weight: 400;
+    line-height: 1.7;
 }
 
 a {
@@ -126,9 +129,10 @@ a:focus {
 }
 
 .nav-link {
-    color: var(--text-dark);
-    font-weight: 500;
+    color: var(--dark-color);
+    font-weight: 700;
     transition: var(--transition);
+    font-size: 0.95rem;
 }
 
 .nav-link:hover,
@@ -168,19 +172,25 @@ a:focus {
     margin: 0 auto;
     position: relative;
     z-index: 1;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .hero-title {
     font-size: 3.5rem;
     margin-bottom: 1rem;
     animation: slideInDown 0.8s ease;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.4);
 }
 
 .hero-subtitle {
     font-size: 1.5rem;
     margin-bottom: 2rem;
-    color: rgba(255, 255, 255, 0.9);
+    color: #f0f0f0;
     animation: slideInUp 0.8s ease;
+    font-weight: 500;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .hero-wave {
@@ -284,6 +294,8 @@ a:focus {
     text-align: center;
     margin-bottom: 3rem;
     color: var(--dark-color);
+    font-weight: 800;
+    font-size: 2.2rem;
 }
 
 .map-section {
@@ -318,6 +330,8 @@ a:focus {
     border-radius: var(--border-radius);
     font-size: 1rem;
     transition: var(--transition);
+    color: var(--dark-color);
+    font-weight: 500;
 }
 
 .search-input:focus {
@@ -327,7 +341,8 @@ a:focus {
 }
 
 .search-input::placeholder {
-    color: var(--text-light);
+    color: #999999;
+    font-weight: 400;
 }
 
 .map-container {
@@ -356,11 +371,13 @@ a:focus {
     text-align: center;
     box-shadow: var(--box-shadow);
     transition: var(--transition);
+    border: 2px solid #e0e0e0;
 }
 
 .weather-card:hover {
     transform: translateY(-4px);
     box-shadow: var(--box-shadow-lg);
+    border-color: var(--primary-color);
 }
 
 .weather-icon {
@@ -370,21 +387,23 @@ a:focus {
 
 .weather-temp {
     font-size: 2rem;
-    font-weight: 700;
-    color: var(--primary-color);
+    font-weight: 800;
+    color: var(--dark-color);
     margin-bottom: 0.5rem;
 }
 
 .weather-description {
-    color: var(--text-light);
+    color: var(--dark-color);
     margin-bottom: 1rem;
+    font-weight: 600;
 }
 
 .weather-details {
     display: flex;
     justify-content: space-around;
     font-size: 0.9rem;
-    color: var(--text-light);
+    color: var(--dark-color);
+    font-weight: 500;
 }
 
 /* ========== Events List ========== */
@@ -401,11 +420,13 @@ a:focus {
     border-radius: var(--border-radius);
     box-shadow: var(--box-shadow);
     transition: var(--transition);
+    border: 1px solid #e0e0e0;
 }
 
 .event-card:hover {
     box-shadow: var(--box-shadow-lg);
     transform: translateX(4px);
+    border-color: var(--primary-color);
 }
 
 .event-date {
@@ -414,7 +435,7 @@ a:focus {
     color: var(--dark-color);
     padding: 0.5rem 1rem;
     border-radius: 20px;
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.85rem;
     margin-bottom: 1rem;
 }
@@ -423,6 +444,7 @@ a:focus {
     font-size: 1.3rem;
     margin-bottom: 0.5rem;
     color: var(--dark-color);
+    font-weight: 700;
 }
 
 .event-location {
@@ -430,7 +452,8 @@ a:focus {
     align-items: center;
     gap: 0.5rem;
     margin-bottom: 1rem;
-    color: var(--text-light);
+    color: var(--dark-color);
+    font-weight: 600;
 }
 
 .event-participants {
@@ -438,7 +461,8 @@ a:focus {
     align-items: center;
     gap: 0.5rem;
     margin-bottom: 1rem;
-    color: var(--text-light);
+    color: var(--dark-color);
+    font-weight: 600;
 }
 
 .event-actions {
@@ -463,11 +487,13 @@ a:focus {
     border-radius: var(--border-radius);
     text-align: center;
     transition: var(--transition);
+    border: 2px solid #e0e0e0;
 }
 
 .feature-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--box-shadow-lg);
+    border-color: var(--secondary-color);
 }
 
 .feature-icon {
@@ -478,10 +504,12 @@ a:focus {
 .feature-card h3 {
     color: var(--dark-color);
     margin-bottom: 1rem;
+    font-weight: 700;
 }
 
 .feature-card p {
-    color: var(--text-light);
+    color: var(--dark-color);
+    font-weight: 500;
 }
 
 /* ========== Footer ========== */
